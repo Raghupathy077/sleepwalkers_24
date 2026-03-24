@@ -1,0 +1,64 @@
+/* ========================================
+   LOGO POSITIONING CONTROLS
+   Edit these values to move the logo
+======================================== */
+
+/* LOGO SECTION - Left corner positioning */
+.logo {
+  display: flex;
+  align-items: center;             /* EDIT: Vertical alignment (center/flex-start/flex-end) */
+  flex: 0 0 auto;                 /* Don't grow or shrink */
+  position: absolute;              /* EDIT: Position type (absolute/relative/static) */
+  left: 30px;                     /* EDIT: Distance from left edge (increase/decrease) */
+  top: 50%;                       /* EDIT: Vertical position (50% = center) */
+  transform: translateY(-50%);     /* EDIT: Center vertically */
+  z-index: 10;                    /* EDIT: Layer order */
+}
+
+/* LOGO LINK STYLING */
+.logo a {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  color: inherit;
+  transition: all 0.3s ease;      /* EDIT: Hover transition speed */
+}
+
+/* LOGO TEXT STYLING */
+.logo h2 {
+  color: white;                   /* EDIT: Logo text color */
+  margin: 0;
+  font-size: 1.8rem;             /* EDIT: Logo text size */
+  font-weight: 700;              /* EDIT: Logo text weight */
+  letter-spacing: 1px;           /* EDIT: Space between letters */
+}
+
+/* LOGO HOVER EFFECTS */
+.logo a:hover {
+  transform: scale(1.05);         /* EDIT: Hover scale effect */
+  opacity: 0.9;                  /* EDIT: Hover opacity */
+}
+
+/* RESPONSIVE LOGO POSITIONING */
+@media (max-width: 768px) {
+  .logo {
+    position: relative;           /* EDIT: Mobile position type */
+    left: 0;                     /* EDIT: Mobile left position */
+    top: auto;                   /* EDIT: Mobile top position */
+    transform: none;             /* EDIT: Remove mobile transform */
+  }
+  
+  .logo h2 {
+    font-size: 1.5rem;           /* EDIT: Mobile logo size */
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    left: 10px;                  /* EDIT: Small mobile left position */
+  }
+  
+  .logo h2 {
+    font-size: 1.3rem;           /* EDIT: Small mobile logo size */
+  }
+}

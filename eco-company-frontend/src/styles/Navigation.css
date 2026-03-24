@@ -1,0 +1,165 @@
+/* ========================================
+   NAVIGATION BAR CONTROLS
+   Edit these values to customize navigation
+======================================== */
+
+/* NAVIGATION CONTAINER - Right corner */
+.nav {
+  display: flex;
+  gap: 25px;                       /* EDIT: Space between menu items (increase/decrease) */
+  align-items: center;             /* EDIT: Vertical alignment (center/flex-start/flex-end) */
+  flex: 0 0 auto;                 /* EDIT: Flex behavior (0 0 auto = fixed size) */
+  flex-wrap: nowrap;              /* EDIT: Wrapping (nowrap/wrap) */
+  justify-content: flex-end;       /* EDIT: Horizontal alignment (flex-start/center/flex-end) */
+  padding: 0;                     /* EDIT: Navigation container padding */
+  margin: 0;                      /* EDIT: Navigation container margin */
+  position: absolute;              /* EDIT: Position in right corner */
+  right: 30px;                    /* EDIT: Distance from right edge */
+  top: 50%;                       /* EDIT: Vertical center */
+  transform: translateY(-50%);     /* EDIT: Perfect vertical centering */
+}
+
+/* REGULAR NAVIGATION LINKS (Home, About Us, Blog, Contact Us) */
+.nav a {
+  text-decoration: none;
+  color: white;                   /* EDIT: Link text color */
+  font-weight: 500;               /* EDIT: Link font weight (400/500/600/700) */
+  font-size: 0.9rem;              /* EDIT: Link font size - CONSISTENT */
+  transition: all 0.15s;          /* EDIT: Hover transition speed */
+  position: relative;
+  text-transform: uppercase;       /* EDIT: Text case (uppercase/lowercase/capitalize/none) */
+  white-space: nowrap;
+  /* BUTTON ALIGNMENT CONTROLS */
+  display: flex;                   /* EDIT: Button display type */
+  align-items: center;             /* EDIT: Vertical center alignment */
+  padding: 8px 12px;              /* EDIT: Button padding (top/bottom left/right) */
+  margin: 0 2px;                  /* EDIT: Space around each button */
+  border-radius: 4px;             /* EDIT: Button corner rounding */
+}
+
+/* NAVIGATION LINK HOVER EFFECTS */
+.nav a:hover {
+  color: white;                    /* EDIT: Hover text color */
+  background: rgba(45, 90, 39, 0.8); /* EDIT: Dark green hover background */
+  transform: translateY(-2px);     /* EDIT: Hover lift effect */
+  box-shadow: 0 4px 15px rgba(45, 90, 39, 0.6); /* EDIT: Dark green glow effect */
+}
+
+/* NAVIGATION LINK UNDERLINES */
+.nav a::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;                    /* EDIT: Distance of underline from text */
+  left: 50%;                      /* EDIT: Underline start position */
+  transform: translateX(-50%);     /* EDIT: Center underline */
+  width: 0;
+  height: 2px;                     /* EDIT: Thickness of underline */
+  background: white;               /* EDIT: Underline color */
+  transition: width 0.15s;         /* EDIT: Underline animation speed */
+  border-radius: 1px;             /* EDIT: Underline corner rounding */
+}
+
+.nav a:hover::after {
+  width: 80%;                     /* EDIT: Underline width on hover */
+}
+
+/* DROPDOWN BUTTONS (Renewable Energy, Transmission Lines, Projects/Services) */
+.dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;             /* EDIT: Vertical alignment of dropdown container */
+  margin: 0 2px;                  /* EDIT: Space around dropdown buttons */
+}
+
+.dropdown-trigger {
+  background: none;               /* EDIT: Button background */
+  border: none;                   /* EDIT: Button border */
+  color: white;                   /* EDIT: Button text color */
+  font-weight: 500;               /* EDIT: Button font weight - CONSISTENT */
+  font-size: 0.9rem;              /* EDIT: Button font size - CONSISTENT */
+  cursor: pointer;
+  /* DROPDOWN BUTTON ALIGNMENT CONTROLS */
+  display: flex;                   /* EDIT: Button display type */
+  align-items: center;             /* EDIT: Vertical alignment inside button */
+  justify-content: center;         /* EDIT: Horizontal alignment of text+arrow */
+  gap: 8px;                       /* EDIT: Space between text and arrow */
+  padding: 8px 12px;              /* EDIT: Button padding (top/bottom left/right) */
+  margin: 0;                      /* EDIT: Button margins */
+  border-radius: 4px;             /* EDIT: Button corner rounding */
+  transition: all 0.3s ease;      /* EDIT: Button transition speed */
+  position: relative;
+  text-transform: uppercase;       /* EDIT: Text case */
+  white-space: nowrap;
+  line-height: 1;
+}
+
+/* DROPDOWN BUTTON HOVER EFFECTS */
+.dropdown-trigger:hover {
+  background: rgba(45, 90, 39, 0.8); /* EDIT: Dark green hover background */
+  transform: translateY(-2px);     /* EDIT: Hover lift effect */
+  box-shadow: 0 4px 15px rgba(45, 90, 39, 0.6); /* EDIT: Dark green glow effect */
+  color: white;                    /* EDIT: Keep text white on hover */
+}
+
+/* DROPDOWN BUTTON UNDERLINES */
+.dropdown-trigger::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;                    /* EDIT: Distance of underline from dropdown button */
+  left: 50%;                      /* EDIT: Underline start position */
+  transform: translateX(-50%);     /* EDIT: Center underline */
+  width: 0;
+  height: 2px;                     /* EDIT: Thickness of dropdown underline */
+  background: white;               /* EDIT: Underline color */
+  transition: width 0.15s;         /* EDIT: Underline animation speed */
+  border-radius: 1px;             /* EDIT: Underline corner rounding */
+}
+
+.dropdown-trigger:hover::after {
+  width: 80%;                     /* EDIT: Dropdown underline width on hover */
+}
+
+/* DROPDOWN ARROW STYLING */
+.dropdown-arrow {
+  font-size: 12px;                 /* EDIT: Arrow size */
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1); /* EDIT: Arrow animation */
+  margin-left: 4px;               /* EDIT: Space between text and arrow */
+  color: white !important;         /* EDIT: Arrow color - CHANGED TO WHITE */
+}
+
+.dropdown:hover .dropdown-arrow {
+  transform: rotate(180deg);       /* EDIT: Arrow rotation on hover */
+  color: white !important;         /* EDIT: Arrow hover color - CHANGED TO WHITE */
+}
+
+/* MOBILE NAVIGATION STYLES */
+@media (max-width: 768px) {
+  .nav {
+    gap: 15px;                     /* EDIT: Mobile spacing between items */
+    padding: 20px;                 /* EDIT: Mobile navigation padding */
+    justify-content: center;        /* EDIT: Mobile alignment */
+  }
+  
+  .nav a {
+    font-size: 0.9rem;             /* EDIT: Mobile link font size */
+    padding: 10px 8px;             /* EDIT: Mobile button padding */
+  }
+  
+  .dropdown-trigger {
+    font-size: 0.9rem;             /* EDIT: Mobile dropdown font size */
+    padding: 10px 8px;             /* EDIT: Mobile dropdown padding */
+  }
+}
+
+@media (max-width: 480px) {
+  .nav {
+    gap: 10px;                     /* EDIT: Small mobile spacing */
+    flex-direction: column;         /* EDIT: Stack items vertically on small screens */
+  }
+  
+  .nav a,
+  .dropdown-trigger {
+    width: 100%;                   /* EDIT: Full width buttons on small screens */
+    text-align: center;            /* EDIT: Center text on small screens */
+  }
+}

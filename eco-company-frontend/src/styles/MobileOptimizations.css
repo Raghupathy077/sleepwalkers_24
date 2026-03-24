@@ -1,0 +1,49 @@
+/* Mobile Performance Optimizations */
+@media screen and (max-width: 768px) {
+  
+  /* Hardware Acceleration for Smooth Scrolling */
+  * {
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    -webkit-perspective: 1000;
+    perspective: 1000;
+  }
+  
+  /* Optimize Touch Interactions */
+  button, a, .nav-toggle {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  
+  /* Reduce Reflows and Repaints */
+  .hero, .services, .content, .footer {
+    will-change: transform;
+    contain: layout style paint;
+  }
+  
+  /* Smooth Scrolling */
+  html {
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+  }
+  
+  /* Optimize Animations */
+  .service-card:hover {
+    transform: translateY(-4px) translateZ(0);
+  }
+  
+  .btn-primary:hover, .btn-secondary:hover {
+    transform: translateY(-1px) translateZ(0);
+  }
+  
+  /* Prevent Layout Shifts */
+  img, .image-placeholder {
+    contain: layout;
+  }
+  
+}

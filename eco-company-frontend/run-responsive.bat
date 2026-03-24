@@ -1,0 +1,9 @@
+@echo off
+echo Backing up original App.js...
+copy "src\App.js" "src\App_backup.js"
+
+echo Replacing with responsive version...
+copy "src\ResponsiveApp.js" "src\App.js"
+
+echo Starting the development server...
+npm start

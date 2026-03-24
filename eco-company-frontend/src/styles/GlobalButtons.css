@@ -1,0 +1,142 @@
+/* ========================================
+   GLOBAL PILL-SHAPED BUTTON STYLES
+   Applied to all buttons except excluded ones
+   ======================================== */
+
+/* Base button styles - excludes View All Services, Products, and Blogs */
+.btn-primary,
+.btn-secondary,
+.btn-white,
+.cta-button:not(.view-all-services .cta-button):not(.view-all-products .cta-button):not(.view-all-blogs .cta-button),
+.cta-button-green,
+.view-service-btn,
+.view-product-btn,
+.view-details-btn,
+.buy-btn-green,
+.view-btn-green,
+.back-btn-modal,
+.filter-btn,
+.submit-btn,
+button[type="submit"],
+input[type="submit"],
+.social-btn {
+  /* Pill shape */
+  border-radius: 50px !important;
+  
+  /* Outlined design */
+  background: transparent !important;
+  border: 2px solid #4CAF50 !important;
+  color: #4CAF50 !important;
+  
+  /* Smooth transition */
+  transition: all 0.25s ease !important;
+  
+  /* Remove gradients and shadows */
+  box-shadow: none !important;
+  background-image: none !important;
+  animation: none !important;
+}
+
+/* Blog page View All Blogs button - outlined pill style */
+.view-all-services .cta-button {
+  background: transparent !important;
+  border: 2px solid #4CAF50 !important;
+  color: #4CAF50 !important;
+  border-radius: 50px !important;
+  box-shadow: none !important;
+  background-image: none !important;
+  animation: none !important;
+  transition: all 0.25s ease !important;
+}
+
+.view-all-services .cta-button:hover {
+  background: #4CAF50 !important;
+  color: #ffffff !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* Home page Enquire Us button - modern shadow style */
+.hero .btn-secondary {
+  background: #4CAF50 !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 50px !important;
+  padding: 1.2rem 2.5rem !important;
+  font-size: 1.1rem !important;
+  font-weight: 700 !important;
+  text-align: center !important;
+  display: inline-block !important;
+  cursor: pointer !important;
+  text-decoration: none !important;
+  box-shadow: 
+    0 2px 4px rgba(255, 255, 255, 0.2) inset,
+    0 6px 20px rgba(76, 175, 80, 0.4),
+    0 2px 8px rgba(0, 0, 0, 0.15) !important;
+  transition: all 0.3s ease !important;
+  background-image: none !important;
+  animation: none !important;
+}
+
+.hero .btn-secondary:hover {
+  background: #4CAF50 !important;
+  color: #ffffff !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 
+    0 2px 4px rgba(255, 255, 255, 0.3) inset,
+    0 8px 25px rgba(76, 175, 80, 0.5),
+    0 4px 12px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Hover effect for all buttons except excluded ones */
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-white:hover,
+.cta-button:not(.view-all-services .cta-button):not(.view-all-products .cta-button):not(.view-all-blogs .cta-button):hover,
+.cta-button-green:hover,
+.view-service-btn:hover,
+.view-product-btn:hover,
+.view-details-btn:hover,
+.buy-btn-green:hover,
+.view-btn-green:hover,
+.back-btn-modal:hover,
+.filter-btn:hover,
+.submit-btn:hover,
+button[type="submit"]:hover,
+input[type="submit"]:hover,
+.social-btn:hover {
+  background: #4CAF50 !important;
+  color: #ffffff !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* Active filter button */
+.filter-btn.active {
+  background: #4CAF50 !important;
+  color: #ffffff !important;
+  border-color: #4CAF50 !important;
+}
+
+/* Mobile hover state reset */
+@media (max-width: 768px) {
+  .btn-primary:hover,
+  .btn-secondary:hover,
+  .btn-white:hover,
+  .cta-button:not(.view-all-services .cta-button):not(.view-all-products .cta-button):not(.view-all-blogs .cta-button):hover,
+  .cta-button-green:hover,
+  .view-service-btn:hover,
+  .view-product-btn:hover,
+  .view-details-btn:hover,
+  .buy-btn-green:hover,
+  .view-btn-green:hover,
+  .back-btn-modal:hover,
+  .filter-btn:hover,
+  .submit-btn:hover,
+  button[type="submit"]:hover,
+  input[type="submit"]:hover,
+  .social-btn:hover {
+    background: transparent !important;
+    color: #4CAF50 !important;
+  }
+}
